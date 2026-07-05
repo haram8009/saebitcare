@@ -25,6 +25,8 @@
 app/favicon_io/
 *.pem
 .idea
+.worktrees/
+.superpowers/
 
 # debug
 npm-debug.log*
