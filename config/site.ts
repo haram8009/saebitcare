@@ -52,7 +52,7 @@ export const siteConfig = {
       koreanName: "천장형 에어컨 청소",
       description: "사무실·매장에 설치된 4방향 카세트 타입. 전문 장비로 안전하게 청소합니다.",
       icon: "🏢",
-      price: 100000,
+      price: 90000,
       duration: "약 2시간",
     },
     {

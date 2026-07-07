@@ -37,6 +37,12 @@ export default function Services() {
             </div>
           ))}
         </div>
+        <div className="mt-4 flex items-start gap-2.5 rounded-xl border border-[#FED7AA] bg-[#FFF7ED] px-4 py-3.5 text-[#9A3412]">
+          <span className="text-base leading-relaxed" aria-hidden="true">⚠️</span>
+          <p className="text-sm font-semibold leading-relaxed">
+            오염도 및 작업 난이도에 따라 추가 요금이 발생할 수 있습니다.
+          </p>
+        </div>
       </div>
     </section>
   );

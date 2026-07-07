@@ -3,8 +3,8 @@ import { ShieldCheck, Leaf, BadgeCheck, Clock } from "lucide-react";
 const reasons = [
   {
     icon: ShieldCheck,
-    title: "전문 자격 보유",
-    description: "가전제품 청소 전문가 자격증을 보유한 기술자가 직접 방문합니다.",
+    title: "전문 교육 이수",
+    description: "가전제품 청소 전문 교육을 이수한 기술자가 직접 방문합니다.",
   },
   {
     icon: Leaf,

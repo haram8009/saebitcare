@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
+import CleaningPreparation from "@/components/CleaningPreparation";
 import Gallery from "@/components/Gallery";
 import WhyUs from "@/components/WhyUs";
 import Testimonials from "@/components/Testimonials";
@@ -21,6 +22,7 @@ export default function Home() {
         <div id="hero-sentinel" />
         <Services />
         <Process />
+        <CleaningPreparation />
         {/* <Gallery /> */}
         <WhyUs />
         {/* <Testimonials /> */}
